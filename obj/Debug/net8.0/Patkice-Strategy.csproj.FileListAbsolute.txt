@@ -1,0 +1,14 @@
+C:\Users\Tatica\Desktop\Patkice-Strategy\bin\Debug\net8.0\Patkice-Strategy.exe
+C:\Users\Tatica\Desktop\Patkice-Strategy\bin\Debug\net8.0\Patkice-Strategy.deps.json
+C:\Users\Tatica\Desktop\Patkice-Strategy\bin\Debug\net8.0\Patkice-Strategy.runtimeconfig.json
+C:\Users\Tatica\Desktop\Patkice-Strategy\bin\Debug\net8.0\Patkice-Strategy.dll
+C:\Users\Tatica\Desktop\Patkice-Strategy\bin\Debug\net8.0\Patkice-Strategy.pdb
+C:\Users\Tatica\Desktop\Patkice-Strategy\obj\Debug\net8.0\Patkice-Strategy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tatica\Desktop\Patkice-Strategy\obj\Debug\net8.0\Patkice-Strategy.AssemblyInfoInputs.cache
+C:\Users\Tatica\Desktop\Patkice-Strategy\obj\Debug\net8.0\Patkice-Strategy.AssemblyInfo.cs
+C:\Users\Tatica\Desktop\Patkice-Strategy\obj\Debug\net8.0\Patkice-Strategy.csproj.CoreCompileInputs.cache
+C:\Users\Tatica\Desktop\Patkice-Strategy\obj\Debug\net8.0\Patkice-Strategy.dll
+C:\Users\Tatica\Desktop\Patkice-Strategy\obj\Debug\net8.0\refint\Patkice-Strategy.dll
+C:\Users\Tatica\Desktop\Patkice-Strategy\obj\Debug\net8.0\Patkice-Strategy.pdb
+C:\Users\Tatica\Desktop\Patkice-Strategy\obj\Debug\net8.0\Patkice-Strategy.genruntimeconfig.cache
+C:\Users\Tatica\Desktop\Patkice-Strategy\obj\Debug\net8.0\ref\Patkice-Strategy.dll

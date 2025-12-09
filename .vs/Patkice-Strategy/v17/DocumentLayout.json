@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tatica\\Desktop\\Patkice-Strategy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15B984BB-127E-4777-938D-7087FC76A5E6}|Patkice-Strategy.csproj|c:\\users\\tatica\\desktop\\patkice-strategy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B984BB-127E-4777-938D-7087FC76A5E6}|Patkice-Strategy.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B984BB-127E-4777-938D-7087FC76A5E6}|Patkice-Strategy.csproj|c:\\users\\tatica\\desktop\\patkice-strategy\\mortalduck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B984BB-127E-4777-938D-7087FC76A5E6}|Patkice-Strategy.csproj|solutionrelative:mortalduck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B984BB-127E-4777-938D-7087FC76A5E6}|Patkice-Strategy.csproj|c:\\users\\tatica\\desktop\\patkice-strategy\\duck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B984BB-127E-4777-938D-7087FC76A5E6}|Patkice-Strategy.csproj|solutionrelative:duck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Tatica\\Desktop\\Patkice-Strategy\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Tatica\\Desktop\\Patkice-Strategy\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T13:33:51.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MortalDuck.cs",
+              "DocumentMoniker": "C:\\Users\\Tatica\\Desktop\\Patkice-Strategy\\MortalDuck.cs",
+              "RelativeDocumentMoniker": "MortalDuck.cs",
+              "ToolTip": "C:\\Users\\Tatica\\Desktop\\Patkice-Strategy\\MortalDuck.cs",
+              "RelativeToolTip": "MortalDuck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T13:36:56.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Duck.cs",
+              "DocumentMoniker": "C:\\Users\\Tatica\\Desktop\\Patkice-Strategy\\Duck.cs",
+              "RelativeDocumentMoniker": "Duck.cs",
+              "ToolTip": "C:\\Users\\Tatica\\Desktop\\Patkice-Strategy\\Duck.cs",
+              "RelativeToolTip": "Duck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T13:36:01.411Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
